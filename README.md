@@ -1,12 +1,12 @@
-# Hi!
+# Hi :)
 
  
 
-## I'm Victoria Bispo!
+## I'm Victoria Bispo.
 
  
 
-:computer: I'm FullStack Sofware Engineer!
+:computer: I'm FullStack Sofware Engineer.
 
 :house_with_garden: I’m from Brazil.
 
